@@ -1,0 +1,1 @@
+{"chainbox": [320, 380, 760, 520], "light": [-0.4, -1.0], "mmcell": 12.5, "T": 0.24, "zl": [0, 0.035, 0.035], "pieces": [{"tab": true, "tabup": 0.6, "rout": 3.2, "rhole": 1.5, "hole_img": [702, 470], "theta": -50, "seed": 1}, {"tab": false, "u": 5.9, "v": 0.7, "theta": 4, "seed": 2}], "out": "mat_v2.png"}
